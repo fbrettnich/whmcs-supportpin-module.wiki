@@ -1,4 +1,4 @@
-## Here is a step by step guide to install the Support PIN WHMCS module:
+### Here is a step by step guide to install the Support PIN WHMCS module:
 
 1. Download the [modules/supportpin folder](https://github.com/fbrettnich/WHMCS-SupportPin) from Github
 2. Connect to your server where WHMCS is located
